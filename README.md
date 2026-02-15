@@ -163,6 +163,8 @@ Here are some projects that have been built using this transcript archive:
 
 **[Lenny's Knowledge Graph](https://lennysgraph.vercel.app/)** by [Eze Actis Grosso](https://www.linkedin.com/in/fractionaltech/) - Explore concepts, frameworks, guests, and books across 330+ episodes. Find connections, ask questions, and get answers with the exact episode and timestamp—click straight to that moment on YouTube.
 
+**[Espresso](https://getespresso.vercel.app/)** by [somthebuilder](https://github.com/somthebuilder) - AI-powered podcast intelligence platform featuring curated concepts, insights, and Bean — a conversational AI assistant that answers questions grounded in real podcast transcript evidence with timestamped source citations.
+
 Have you built something with these transcripts? Open a PR to add your project to this list!
 
 ## Disclaimer
